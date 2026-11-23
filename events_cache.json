@@ -1,23 +1,5 @@
 [
     {
-        "title": "לקום תמיד על רגל ימין | חדרה 16.11",
-        "lecturer": "עמרי רוזנבליט",
-        "location": "",
-        "time": "",
-        "link": "https://www.mizrahi-tefahot.co.il/nifgashim/events/omri-rozenblit-hadera-branch/",
-        "status_text": "פתוח להרשמה",
-        "is_closed": false
-    },
-    {
-        "title": "לקום תמיד על רגל ימין | פתח תקווה 18.11",
-        "lecturer": "עמרי רוזנבליט",
-        "location": "",
-        "time": "",
-        "link": "https://www.mizrahi-tefahot.co.il/nifgashim/events/omri-rozenblit-asakim-petach-tikba/",
-        "status_text": "פתוח להרשמה",
-        "is_closed": false
-    },
-    {
         "title": "לקום תמיד על רגל ימין | קריית עסקים חולון 2.12",
         "lecturer": "עמרי רוזנבליט",
         "location": "פארק עסקים חולון",
@@ -25,5 +7,23 @@
         "link": "https://www.mizrahi-tefahot.co.il/nifgashim/events/omri-rozenblit-asakim-holon/",
         "status_text": "הרצאה מלאה",
         "is_closed": true
+    },
+    {
+        "title": "סיפור על גבורה וחושך | 18.12 סינמה סיטי נתניה",
+        "lecturer": "אדוה דדון וידין גלמן",
+        "location": "סינמה סיטי נתניה",
+        "time": "18/12 | 09:00",
+        "link": "https://www.mizrahi-tefahot.co.il/nifgashim/events/adva-yadin-netanya-cinema/",
+        "status_text": "פתוח להרשמה",
+        "is_closed": false
+    },
+    {
+        "title": "סיפור על גבורה וחושך | 25.12 סינמה סיטי ראשל\"צ",
+        "lecturer": "אדוה דדון וידין גלמן",
+        "location": "סינמה סיטי ראשל\"צ",
+        "time": "25/12 | 09:00",
+        "link": "https://www.mizrahi-tefahot.co.il/nifgashim/events/adva-yadin-rishon-cinema/",
+        "status_text": "פתוח להרשמה",
+        "is_closed": false
     }
 ]
