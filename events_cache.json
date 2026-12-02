@@ -5,8 +5,8 @@
         "location": "פארק עסקים חולון",
         "time": "02/12 | 19:00",
         "link": "https://www.mizrahi-tefahot.co.il/nifgashim/events/omri-rozenblit-asakim-holon/",
-        "status_text": "מקומות בודדים",
-        "is_closed": false
+        "status_text": "הרצאה מלאה",
+        "is_closed": true
     },
     {
         "title": "סיפור על גבורה וחושך | 18.12 סינמה סיטי נתניה",
