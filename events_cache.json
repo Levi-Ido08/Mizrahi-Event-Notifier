@@ -2,11 +2,11 @@
     {
         "title": "לקום תמיד על רגל ימין | קריית עסקים חולון 2.12",
         "lecturer": "עמרי רוזנבליט",
-        "location": "פארק עסקים חולון",
-        "time": "02/12 | 19:00",
+        "location": "",
+        "time": "",
         "link": "https://www.mizrahi-tefahot.co.il/nifgashim/events/omri-rozenblit-asakim-holon/",
-        "status_text": "הרצאה מלאה",
-        "is_closed": true
+        "status_text": "פתוח להרשמה",
+        "is_closed": false
     },
     {
         "title": "סיפור על גבורה וחושך | 18.12 סינמה סיטי נתניה",
