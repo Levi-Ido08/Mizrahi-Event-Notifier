@@ -16,5 +16,14 @@
         "link": "https://www.mizrahi-tefahot.co.il/nifgashim/events/adva-yadin-rishon-cinema/",
         "status_text": "הרצאה מלאה",
         "is_closed": true
+    },
+    {
+        "title": "לבעלי עסקים פרטיים לקוחות הבנק בלבד",
+        "lecturer": "הכנס לעסקים שרוצים לצמוח",
+        "location": "לאגו אירועים",
+        "time": "27/12 | 08:00",
+        "link": "https://www.mizrahi-tefahot.co.il/nifgashim/events/momentum/",
+        "status_text": "פתוח להרשמה",
+        "is_closed": false
     }
 ]
