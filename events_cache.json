@@ -14,8 +14,8 @@
         "location": "סינמה סיטי ראשל\"צ",
         "time": "25/12 | 09:00",
         "link": "https://www.mizrahi-tefahot.co.il/nifgashim/events/adva-yadin-rishon-cinema/",
-        "status_text": "הרצאה מלאה",
-        "is_closed": true
+        "status_text": "מקומות בודדים",
+        "is_closed": false
     },
     {
         "title": "לבעלי עסקים פרטיים לקוחות הבנק בלבד",
