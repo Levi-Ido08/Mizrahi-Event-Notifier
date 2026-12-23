@@ -1,14 +1,5 @@
 [
     {
-        "title": "צמיחה מתוך משבר | 18.12 סינמה סיטי נתניה",
-        "lecturer": "אדוה דדון וידין גלמן",
-        "location": "",
-        "time": "",
-        "link": "https://www.mizrahi-tefahot.co.il/nifgashim/events/adva-yadin-netanya-cinema/",
-        "status_text": "פתוח להרשמה",
-        "is_closed": false
-    },
-    {
         "title": "צמיחה מתוך משבר | 25.12 סינמה סיטי ראשל\"צ",
         "lecturer": "אדוה דדון וידין גלמן",
         "location": "סינמה סיטי ראשל\"צ",
@@ -23,6 +14,42 @@
         "location": "לאגו אירועים",
         "time": "27/12 | 08:00",
         "link": "https://www.mizrahi-tefahot.co.il/nifgashim/events/momentum/",
+        "status_text": "פתוח להרשמה",
+        "is_closed": false
+    },
+    {
+        "title": "שעת מלחמה | 20.1 פרדס חנה",
+        "lecturer": "יוסי יהושוע",
+        "location": "",
+        "time": "",
+        "link": "https://www.mizrahi-tefahot.co.il/nifgashim/events/yossi-yehoshua-pardes-hana/",
+        "status_text": "פתוח להרשמה",
+        "is_closed": false
+    },
+    {
+        "title": "שעת מלחמה | 27.1 אפק ראש העין",
+        "lecturer": "יוסי יהושוע",
+        "location": "",
+        "time": "",
+        "link": "https://www.mizrahi-tefahot.co.il/nifgashim/events/yossi-yehoshua-rosh-hain/",
+        "status_text": "פתוח להרשמה",
+        "is_closed": false
+    },
+    {
+        "title": "לקום תמיד על רגל ימין | קריית עסקים חולון 2.12",
+        "lecturer": "עמרי רוזנבליט",
+        "location": "",
+        "time": "",
+        "link": "https://www.mizrahi-tefahot.co.il/nifgashim/events/omri-rozenblit-asakim-holon/",
+        "status_text": "פתוח להרשמה",
+        "is_closed": false
+    },
+    {
+        "title": "לקום תמיד על רגל ימין | חולון 2.12",
+        "lecturer": "עמרי רוזנבליט",
+        "location": "",
+        "time": "",
+        "link": "https://www.mizrahi-tefahot.co.il/nifgashim/events/omri-rozenblit-qiryat-asakim-holon/",
         "status_text": "פתוח להרשמה",
         "is_closed": false
     }
