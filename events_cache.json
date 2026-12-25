@@ -2,11 +2,11 @@
     {
         "title": "צמיחה מתוך משבר | 25.12 סינמה סיטי ראשל\"צ",
         "lecturer": "אדוה דדון וידין גלמן",
-        "location": "סינמה סיטי ראשל\"צ",
-        "time": "25/12 | 09:00",
+        "location": "",
+        "time": "",
         "link": "https://www.mizrahi-tefahot.co.il/nifgashim/events/adva-yadin-rishon-cinema/",
-        "status_text": "הרצאה מלאה",
-        "is_closed": true
+        "status_text": "פתוח להרשמה",
+        "is_closed": false
     },
     {
         "title": "לבעלי עסקים פרטיים",
